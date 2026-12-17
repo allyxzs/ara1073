@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="464" viewBox="0 0 880 464" role="img" aria-label="Road risk score per segment">
+<rect width="880" height="464" fill="#120a0e"/>
+<text x="40" y="36" fill="#ffe4e6" font-family="system-ui,sans-serif" font-size="21" font-weight="bold">ARA 1073 · Road Guardian — risk per segment</text>
+<text x="40" y="58" fill="#c9a3ad" font-family="system-ui,sans-serif" font-size="13">Fictional demo segments · 2026-12-17 · bar = risk score (0–100), ranked worst first</text>
+<g font-family="system-ui,sans-serif">
+<line x1="210.0" y1="70" x2="210.0" y2="430" stroke="#33202a" stroke-width="1"/><text x="210.0" y="62" fill="#c9a3ad" font-size="12" text-anchor="middle">0</text>
+<line x1="355.0" y1="70" x2="355.0" y2="430" stroke="#33202a" stroke-width="1"/><text x="355.0" y="62" fill="#c9a3ad" font-size="12" text-anchor="middle">25</text>
+<line x1="500.0" y1="70" x2="500.0" y2="430" stroke="#33202a" stroke-width="1"/><text x="500.0" y="62" fill="#c9a3ad" font-size="12" text-anchor="middle">50</text>
+<line x1="645.0" y1="70" x2="645.0" y2="430" stroke="#33202a" stroke-width="1"/><text x="645.0" y="62" fill="#c9a3ad" font-size="12" text-anchor="middle">75</text>
+<line x1="790.0" y1="70" x2="790.0" y2="430" stroke="#33202a" stroke-width="1"/><text x="790.0" y="62" fill="#c9a3ad" font-size="12" text-anchor="middle">100</text>
+<text x="196" y="99" fill="#ffe4e6" font-size="13.5" text-anchor="end">R8 · Cliff Edge Bend</text>
+<rect x="210" y="82" width="580" height="24" rx="8" fill="#22141c"/>
+<rect x="210" y="82" width="425.7" height="24" rx="8" fill="#ff5a5a"/>
+<text x="645.7" y="99" fill="#ffe4e6" font-size="13.5" font-weight="bold">73.4</text>
+<text x="196" y="116" fill="#a97f8c" font-size="10.5" text-anchor="end">critical · shoulder, visibility, curves</text>
+<text x="196" y="143" fill="#ffe4e6" font-size="13.5" text-anchor="end">R6 · Old Quarry Road</text>
+<rect x="210" y="126" width="580" height="24" rx="8" fill="#22141c"/>
+<rect x="210" y="126" width="359.0" height="24" rx="8" fill="#fb923c"/>
+<text x="579.0" y="143" fill="#ffe4e6" font-size="13.5" font-weight="bold">61.9</text>
+<text x="196" y="160" fill="#a97f8c" font-size="10.5" text-anchor="end">high · shoulder, potholes, signage</text>
+<text x="196" y="187" fill="#ffe4e6" font-size="13.5" text-anchor="end">R2 · Serra Hairpins</text>
+<rect x="210" y="170" width="580" height="24" rx="8" fill="#22141c"/>
+<rect x="210" y="170" width="347.4" height="24" rx="8" fill="#fb923c"/>
+<text x="567.4" y="187" fill="#ffe4e6" font-size="13.5" font-weight="bold">59.9</text>
+<text x="196" y="204" fill="#a97f8c" font-size="10.5" text-anchor="end">high · curves, visibility, shoulder</text>
+<text x="196" y="231" fill="#ffe4e6" font-size="13.5" text-anchor="end">R4 · Fog Hollow</text>
+<rect x="210" y="214" width="580" height="24" rx="8" fill="#22141c"/>
+<rect x="210" y="214" width="272.6" height="24" rx="8" fill="#fb923c"/>
+<text x="492.6" y="231" fill="#ffe4e6" font-size="13.5" font-weight="bold">47</text>
+<text x="196" y="248" fill="#a97f8c" font-size="10.5" text-anchor="end">high · visibility, shoulder</text>
+<text x="196" y="275" fill="#ffe4e6" font-size="13.5" text-anchor="end">R3 · Crater Avenue</text>
+<rect x="210" y="258" width="580" height="24" rx="8" fill="#22141c"/>
+<rect x="210" y="258" width="264.5" height="24" rx="8" fill="#fb923c"/>
+<text x="484.5" y="275" fill="#ffe4e6" font-size="13.5" font-weight="bold">45.6</text>
+<text x="196" y="292" fill="#a97f8c" font-size="10.5" text-anchor="end">high · potholes, traffic</text>
+<text x="196" y="319" fill="#ffe4e6" font-size="13.5" text-anchor="end">R5 · Harbor Approach</text>
+<rect x="210" y="302" width="580" height="24" rx="8" fill="#22141c"/>
+<rect x="210" y="302" width="183.3" height="24" rx="8" fill="#facc15"/>
+<text x="403.3" y="319" fill="#ffe4e6" font-size="13.5" font-weight="bold">31.6</text>
+<text x="196" y="336" fill="#a97f8c" font-size="10.5" text-anchor="end">moderate · traffic</text>
+<text x="196" y="363" fill="#ffe4e6" font-size="13.5" text-anchor="end">R7 · New Bypass</text>
+<rect x="210" y="346" width="580" height="24" rx="8" fill="#22141c"/>
+<rect x="210" y="346" width="59.7" height="24" rx="8" fill="#4ade80"/>
+<text x="279.7" y="363" fill="#ffe4e6" font-size="13.5" font-weight="bold">10.3</text>
+<text x="196" y="380" fill="#a97f8c" font-size="10.5" text-anchor="end">low · —</text>
+<text x="196" y="407" fill="#ffe4e6" font-size="13.5" text-anchor="end">R1 · Straight Plains</text>
+<rect x="210" y="390" width="580" height="24" rx="8" fill="#22141c"/>
+<rect x="210" y="390" width="41.8" height="24" rx="8" fill="#4ade80"/>
+<text x="261.8" y="407" fill="#ffe4e6" font-size="13.5" font-weight="bold">7.2</text>
+<text x="196" y="424" fill="#a97f8c" font-size="10.5" text-anchor="end">low · —</text>
+</g>
+</svg>
